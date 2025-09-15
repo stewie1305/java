@@ -1,0 +1,3 @@
+D001|Diep        |Red         |  2.20|Vong Bach Kim
+C001|Tung        |Red         |  7.30|Ribbon tim
+C003|Cuong       |Red         |  2.60|Vong I <3 U
